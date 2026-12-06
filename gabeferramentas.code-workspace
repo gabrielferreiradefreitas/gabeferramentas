@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "workbench.colorTheme": "Bearded Theme OLED (Experimental)",
+    "workbench.colorCustomizations": {
+      "editor.background": "#110321",
+      "editor.foreground": "#e5e0eb",
+      "sideBar.background": "#18052e",
+      "sideBar.foreground": "#ada1ba",
+      "sideBarSectionHeader.background": "#1f083a",
+      "activityBar.background": "#1f083a",
+      "activityBar.foreground": "#e5e0eb",
+      "activityBarBadge.background": "#862bee",
+      "activityBarBadge.foreground": "#000000",
+      "titleBar.activeBackground": "#1f083a",
+      "titleBar.activeForeground": "#e5e0eb",
+      "titleBar.inactiveBackground": "#18052e",
+      "statusBar.background": "#1f083a",
+      "statusBar.foreground": "#e5e0eb",
+      "statusBar.noFolderBackground": "#1f083a",
+      "statusBar.debuggingBackground": "#862bee",
+      "panel.background": "#110321",
+      "panelTitle.activeForeground": "#e5e0eb",
+      "terminal.background": "#110321",
+      "terminal.foreground": "#e5e0eb",
+      "editorGroupHeader.tabsBackground": "#18052e",
+      "editorGroupHeader.noTabsBackground": "#110321",
+      "tab.activeBackground": "#290d4a",
+      "tab.inactiveBackground": "#18052e",
+      "tab.activeForeground": "#e5e0eb",
+      "tab.border": "#3d1d63",
+      "tab.activeBorderTop": "#862bee",
+      "badge.background": "#862bee",
+      "badge.foreground": "#000000",
+      "focusBorder": "#862bee",
+      "list.activeSelectionBackground": "#290d4a",
+      "list.hoverBackground": "#1f083a"
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "BeardedBear.beardedtheme"
+    ]
+  }
+}
