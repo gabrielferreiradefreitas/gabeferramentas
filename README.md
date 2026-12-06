@@ -9,3 +9,7 @@ Site estático da Gabe Ferramentas e página separada para o grupo de WhatsApp.
 Não há etapa de compilação. Para revisar localmente, abra os arquivos HTML no navegador. As páginas carregam fontes e ícones externos pela internet.
 
 A configuração de dispositivos e contas é mantida fora do código público do site.
+
+## Releases
+
+https://github.com/gabrielferreiradefreitas/gabeferramentas/releases
